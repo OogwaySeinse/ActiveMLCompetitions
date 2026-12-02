@@ -1,5 +1,5 @@
 {
-"fetched_at": "2026-11-30T17:46:41.914325+00:00",
+"fetched_at": "2026-12-02T00:43:33.455430+00:00",
 "records": [
 {
 "name": "MPDD'25 Model Evaluation@ACM Multimedia2025 - Track 1 Elderly",
@@ -1167,7 +1167,7 @@
 "co_authors": null,
 "journal_venue": null,
 "description": "<p>This challenge evaluates algorithm for object detection with bounding box output on COCO dataset.</p>",
-"participants": 794,
+"participants": 795,
 "id": null,
 "canonical_url": null,
 "prize_usd": null,

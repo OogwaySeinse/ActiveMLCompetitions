@@ -1,16 +1,16 @@
 {
  "meta": {
-  "generated_at": "2026-12-04T06:35:41+00:00",
-  "run_date": "2026-12-04",
-  "previous_run_date": "2026-12-03",
+  "generated_at": "2026-12-05T14:54:35+00:00",
+  "run_date": "2026-12-05",
+  "previous_run_date": "2026-12-04",
   "total": 165,
   "raw_records": 167,
   "duplicates_merged": 2,
-  "new_today": 1,
-  "total_prize_usd": 1917836.86,
+  "new_today": 3,
+  "total_prize_usd": 1844717.62,
   "by_platform": {
    "CodaLab": 56,
-   "Devpost": 28,
+   "Devpost": 27,
    "SIGNATE": 19,
    "Tianchi": 13,
    "Zindi": 10,
@@ -19,12 +19,12 @@
    "Kaggle": 8,
    "AIcrowd": 7,
    "Codabench": 2,
+   "Independent": 2,
    "Yandex Cup": 1,
    "CrunchDAO": 1,
-   "Synapse": 1,
-   "Independent": 1
+   "Synapse": 1
   },
-  "fx_source": "open.er-api.com (Fri, 04 Dec 2026 00:02:32 +0000)",
+  "fx_source": "open.er-api.com (Sat, 05 Dec 2026 00:02:31 +0000)",
   "sources": {
    "kaggle": {
     "status": "error",
@@ -38,145 +38,60 @@
     "count": 9,
     "error": null,
     "stale_since": null,
-    "seconds": 2.3
+    "seconds": 3.0
    },
    "drivendata": {
     "status": "ok",
     "count": 8,
     "error": null,
     "stale_since": null,
-    "seconds": 0.8
+    "seconds": 1.0
    },
    "aicrowd": {
     "status": "ok",
     "count": 7,
     "error": null,
     "stale_since": null,
-    "seconds": 0.7
+    "seconds": 1.4
    },
    "codalab": {
     "status": "ok",
     "count": 56,
     "error": null,
     "stale_since": null,
-    "seconds": 6.1
+    "seconds": 7.3
    },
    "devpost": {
     "status": "ok",
-    "count": 28,
+    "count": 27,
     "error": null,
     "stale_since": null,
-    "seconds": 0.5
+    "seconds": 0.6
    },
    "tianchi": {
     "status": "ok",
     "count": 13,
     "error": null,
     "stale_since": null,
-    "seconds": 1.6
+    "seconds": 1.4
    },
    "spa_playwright": {
     "status": "ok",
     "count": 32,
     "error": null,
     "stale_since": null,
-    "seconds": 21.6
+    "seconds": 20.9
    },
    "mlcontests": {
     "status": "ok",
-    "count": 14,
+    "count": 15,
     "error": null,
     "stale_since": null,
-    "seconds": 0.1
+    "seconds": 0.2
    }
   }
  },
  "competitions": [
-  {
-   "name": "Kiroween 2026",
-   "url": "https://kiroween.devpost.com/",
-   "platform": "Devpost",
-   "start_date": "2026-10-30",
-   "end_date": "2026-12-04",
-   "prize_raw": "$100,000",
-   "tags": [
-    "beginner friendly",
-    "machine learning/ai",
-    "open ended",
-    "online"
-   ],
-   "competition_type": "hackathon",
-   "organizer": "Kiro",
-   "co_authors": null,
-   "journal_venue": null,
-   "description": null,
-   "participants": 23200,
-   "id": "bbc267b75f12",
-   "prize_usd": 100000.0,
-   "category": "General ML & AI",
-   "is_research": false,
-   "sources": [
-    "devpost"
-   ],
-   "first_seen": "2026-10-31",
-   "is_new": false
-  },
-  {
-   "name": "AI for Medicine: A Global Student Hackathon on the Future of Care",
-   "url": "https://ai-for-medicine.devpost.com/",
-   "platform": "Devpost",
-   "start_date": "2026-11-04",
-   "end_date": "2026-12-04",
-   "prize_raw": "$0",
-   "tags": [
-    "beginner friendly",
-    "health",
-    "machine learning/ai",
-    "online"
-   ],
-   "competition_type": "hackathon",
-   "organizer": "Open Health AI Collective",
-   "co_authors": null,
-   "journal_venue": null,
-   "description": null,
-   "participants": 537,
-   "id": "cabe936d0ea9",
-   "prize_usd": null,
-   "category": "Healthcare & Biology",
-   "is_research": false,
-   "sources": [
-    "devpost"
-   ],
-   "first_seen": "2026-11-05",
-   "is_new": false
-  },
-  {
-   "name": "Fanshawe Hacks",
-   "url": "https://fanshawe-hacks.devpost.com/",
-   "platform": "Devpost",
-   "start_date": "2026-11-25",
-   "end_date": "2026-12-04",
-   "prize_raw": "$0",
-   "tags": [
-    "machine learning/ai",
-    "online"
-   ],
-   "competition_type": "hackathon",
-   "organizer": "club",
-   "co_authors": null,
-   "journal_venue": null,
-   "description": null,
-   "participants": 25,
-   "id": "7157d1ae1e0a",
-   "prize_usd": null,
-   "category": "General ML & AI",
-   "is_research": false,
-   "sources": [
-    "devpost"
-   ],
-   "first_seen": "2026-11-26",
-   "is_new": false
-  },
   {
    "name": "Domain-Specific Question Answering with LLMs",
    "url": "https://www.codabench.org/competitions/17954/",
@@ -207,30 +122,61 @@
    "is_new": false
   },
   {
-   "name": "Artificiathon 2026",
-   "url": "https://artificiathon-2026.devpost.com/",
+   "name": "Hack the Ridge 2026",
+   "url": "https://hack-the-ridge-2026.devpost.com/",
    "platform": "Devpost",
-   "start_date": "2026-11-29",
+   "start_date": "2026-12-05",
    "end_date": "2026-12-05",
-   "prize_raw": "$0",
+   "prize_raw": "$CAD 0",
    "tags": [
+    "beginner friendly",
+    "design",
     "machine learning/ai",
-    "online"
+    "iroquois ridge highschool"
    ],
    "competition_type": "hackathon",
-   "organizer": "Monta Vista ",
+   "organizer": "Hack The Ridge",
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 10,
-   "id": "2f0fbf280594",
+   "participants": 14,
+   "id": "004370fc0d90",
    "prize_usd": null,
    "category": "General ML & AI",
    "is_research": false,
    "sources": [
     "devpost"
    ],
-   "first_seen": "2026-11-29",
+   "first_seen": "2026-12-05",
+   "is_new": true
+  },
+  {
+   "name": "Econet E-Novate Hackathon 2026",
+   "url": "https://econet-e-novate-hackathon-2026.devpost.com/",
+   "platform": "Devpost",
+   "start_date": "2026-12-02",
+   "end_date": "2026-12-06",
+   "prize_raw": "$45,000",
+   "tags": [
+    "education",
+    "fintech",
+    "machine learning/ai",
+    "rainbow towers, harare"
+   ],
+   "competition_type": "hackathon",
+   "organizer": "Econet Wireless Zimbabwe",
+   "co_authors": null,
+   "journal_venue": null,
+   "description": null,
+   "participants": 473,
+   "id": "a7b44e828a73",
+   "prize_usd": 45000.0,
+   "category": "General ML & AI",
+   "is_research": false,
+   "sources": [
+    "devpost"
+   ],
+   "first_seen": "2026-12-03",
    "is_new": false
   },
   {
@@ -251,7 +197,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 588,
+   "participants": 699,
    "id": "1d8e6eed9a8d",
    "prize_usd": 3000.0,
    "category": "General ML & AI",
@@ -260,6 +206,35 @@
     "devpost"
    ],
    "first_seen": "2026-11-30",
+   "is_new": false
+  },
+  {
+   "name": "AI for Medicine: A Global Student Hackathon on the Future of Care",
+   "url": "https://ai-for-medicine.devpost.com/",
+   "platform": "Devpost",
+   "start_date": "2026-11-04",
+   "end_date": "2026-12-06",
+   "prize_raw": "$0",
+   "tags": [
+    "beginner friendly",
+    "health",
+    "machine learning/ai",
+    "online"
+   ],
+   "competition_type": "hackathon",
+   "organizer": "Open Health AI Collective",
+   "co_authors": null,
+   "journal_venue": null,
+   "description": null,
+   "participants": 562,
+   "id": "cabe936d0ea9",
+   "prize_usd": null,
+   "category": "Healthcare & Biology",
+   "is_research": false,
+   "sources": [
+    "devpost"
+   ],
+   "first_seen": "2026-11-05",
    "is_new": false
   },
   {
@@ -280,7 +255,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 3271,
+   "participants": 3458,
    "id": "888a58e8dc75",
    "prize_usd": 25000.0,
    "category": "General ML & AI",
@@ -309,7 +284,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 429,
+   "participants": 501,
    "id": "46b3e8575b8a",
    "prize_usd": 15000.0,
    "category": "General ML & AI",
@@ -366,7 +341,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 828,
+   "participants": 859,
    "id": "dfd711dace92",
    "prize_usd": 2500.0,
    "category": "General ML & AI",
@@ -375,35 +350,6 @@
     "devpost"
    ],
    "first_seen": "2026-10-16",
-   "is_new": false
-  },
-  {
-   "name": "Econet E-Novate Hackathon 2026",
-   "url": "https://econet-e-novate-hackathon-2026.devpost.com/",
-   "platform": "Devpost",
-   "start_date": "2026-12-02",
-   "end_date": "2026-12-08",
-   "prize_raw": "$45,000",
-   "tags": [
-    "education",
-    "fintech",
-    "machine learning/ai",
-    "rainbow towers, harare"
-   ],
-   "competition_type": "hackathon",
-   "organizer": "Econet Wireless Zimbabwe",
-   "co_authors": null,
-   "journal_venue": null,
-   "description": null,
-   "participants": 254,
-   "id": "a7b44e828a73",
-   "prize_usd": 45000.0,
-   "category": "General ML & AI",
-   "is_research": false,
-   "sources": [
-    "devpost"
-   ],
-   "first_seen": "2026-12-03",
    "is_new": false
   },
   {
@@ -424,7 +370,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 971,
+   "participants": 991,
    "id": "dad2d1ef121e",
    "prize_usd": null,
    "category": "General ML & AI",
@@ -453,7 +399,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 451,
+   "participants": 456,
    "id": "749affafd76b",
    "prize_usd": null,
    "category": "General ML & AI",
@@ -482,7 +428,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 412,
+   "participants": 437,
    "id": "31a39fd2d0f5",
    "prize_usd": 150.0,
    "category": "General ML & AI",
@@ -511,7 +457,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 698,
+   "participants": 719,
    "id": "5e02a021494a",
    "prize_usd": 64000.0,
    "category": "General ML & AI",
@@ -540,7 +486,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 1272,
+   "participants": 1361,
    "id": "b803d0a9d2ba",
    "prize_usd": null,
    "category": "General ML & AI",
@@ -582,32 +528,6 @@
    "is_new": false
   },
   {
-   "name": "GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)",
-   "url": "https://zindi.africa/competitions/GenAI-for-Good-Challenge",
-   "platform": "Zindi",
-   "start_date": "2026-11-05",
-   "end_date": "2026-12-13",
-   "prize_raw": "$40 000 USD",
-   "tags": [
-    "competition"
-   ],
-   "competition_type": "featured",
-   "organizer": "IEEE Humanitarian Technologies x UNDP",
-   "co_authors": null,
-   "journal_venue": null,
-   "description": null,
-   "participants": 994,
-   "id": "acff06fac2b1",
-   "prize_usd": 40000.0,
-   "category": "Generative AI",
-   "is_research": false,
-   "sources": [
-    "zindi"
-   ],
-   "first_seen": "2026-11-05",
-   "is_new": false
-  },
-  {
    "name": "BENIN Fongbe Tonal ASR Challenge",
    "url": "https://zindi.africa/competitions/frugal-tonal-asr-challenge-for-fongbe",
    "platform": "Zindi",
@@ -622,7 +542,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 777,
+   "participants": 814,
    "id": "ac7a8c99118d",
    "prize_usd": 5000.0,
    "category": "Audio & Speech",
@@ -648,7 +568,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 769,
+   "participants": 807,
    "id": "47238169a32e",
    "prize_usd": 5000.0,
    "category": "Other",
@@ -674,7 +594,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 1592,
+   "participants": 1617,
    "id": "165ed8c6f2a6",
    "prize_usd": 5000.0,
    "category": "Other",
@@ -700,7 +620,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 641,
+   "participants": 676,
    "id": "64dc29f0007f",
    "prize_usd": 2500.0,
    "category": "Computer Vision",
@@ -741,6 +661,32 @@
    "is_new": false
   },
   {
+   "name": "GenAI for Good Challenge: Cities Edition (Phase 1 Technical Assessment)",
+   "url": "https://zindi.africa/competitions/GenAI-for-Good-Challenge",
+   "platform": "Zindi",
+   "start_date": "2026-11-05",
+   "end_date": "2026-12-14",
+   "prize_raw": "$40 000 USD",
+   "tags": [
+    "competition"
+   ],
+   "competition_type": "featured",
+   "organizer": "IEEE Humanitarian Technologies x UNDP",
+   "co_authors": null,
+   "journal_venue": null,
+   "description": null,
+   "participants": 1037,
+   "id": "acff06fac2b1",
+   "prize_usd": 40000.0,
+   "category": "Generative AI",
+   "is_research": false,
+   "sources": [
+    "zindi"
+   ],
+   "first_seen": "2026-11-05",
+   "is_new": false
+  },
+  {
    "name": "QNX Global Hackathon",
    "url": "https://qnx.devpost.com/",
    "platform": "Devpost",
@@ -758,7 +704,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 3544,
+   "participants": 3775,
    "id": "5e9a1b402c82",
    "prize_usd": 50000.0,
    "category": "General ML & AI",
@@ -782,9 +728,9 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "免费算力支持、实习内推机会",
-   "participants": 17443,
+   "participants": 17442,
    "id": "c6d27accef22",
-   "prize_usd": 13261.45,
+   "prize_usd": 13247.25,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -841,9 +787,9 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 711,
+   "participants": 731,
    "id": "77bd13b092a7",
-   "prize_usd": 1082.1,
+   "prize_usd": 1082.48,
    "category": "General ML & AI",
    "is_research": false,
    "sources": [
@@ -867,7 +813,7 @@
    "description": "地震局官方赛事",
    "participants": 940,
    "id": "f0227a006b6d",
-   "prize_usd": 4495.41,
+   "prize_usd": 4490.59,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -894,7 +840,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 1819,
+   "participants": 1863,
    "id": "a2c1e5c7cd0e",
    "prize_usd": 7800.0,
    "category": "General ML & AI",
@@ -923,7 +869,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 7325,
+   "participants": 7706,
    "id": "b99a1cf93a5d",
    "prize_usd": 120000.0,
    "category": "General ML & AI",
@@ -952,7 +898,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 191,
+   "participants": 222,
    "id": "74962583c1f7",
    "prize_usd": null,
    "category": "General ML & AI",
@@ -961,7 +907,7 @@
     "devpost"
    ],
    "first_seen": "2026-12-04",
-   "is_new": true
+   "is_new": false
   },
   {
    "name": "SLAY HACKS",
@@ -981,7 +927,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 1099,
+   "participants": 1150,
    "id": "f30745aa9d87",
    "prize_usd": 4500.0,
    "category": "General ML & AI",
@@ -1010,9 +956,9 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 1065,
+   "participants": 1109,
    "id": "9aa07a895d5f",
-   "prize_usd": 736.03,
+   "prize_usd": 737.91,
    "category": "General ML & AI",
    "is_research": false,
    "sources": [
@@ -1034,9 +980,9 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "Real-world scenarios, enterprise-crafted challenges; real-device data, training-ready; real-time evaluation, relentless leaderboard competition.",
-   "participants": 411,
+   "participants": 421,
    "id": "cf5b09f6b87b",
-   "prize_usd": 74923.45,
+   "prize_usd": 74843.24,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -1091,7 +1037,7 @@
    "description": "学术期刊",
    "participants": 1938,
    "id": "852b65e25c24",
-   "prize_usd": 5993.88,
+   "prize_usd": 5987.46,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -1113,9 +1059,9 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "本赛题面向图片和 PDF 文件中的复杂表格识别与内容理解。参赛者需要读取 题目清单，识别目标文档中的表格结构和表格内容，并完成结构恢复、内容提取 或简单推理计算，最终提交可自动评分的 Excel 结果文件。",
-   "participants": 3176,
+   "participants": 3217,
    "id": "c2e042442ff6",
-   "prize_usd": 2996.94,
+   "prize_usd": 2993.73,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -1273,7 +1219,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 3207,
+   "participants": 3462,
    "id": "e40fe0b8a4fe",
    "prize_usd": 10000.0,
    "category": "General ML & AI",
@@ -1302,7 +1248,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 2076,
+   "participants": 2196,
    "id": "4a6d315bd9ca",
    "prize_usd": 25000.0,
    "category": "General ML & AI",
@@ -1356,9 +1302,9 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 791,
+   "participants": 819,
    "id": "be704efc9e12",
-   "prize_usd": 27052.41,
+   "prize_usd": 27062.05,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -1385,7 +1331,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 493,
+   "participants": 500,
    "id": "5f6f2ef22b9b",
    "prize_usd": null,
    "category": "Robotics & Autonomy",
@@ -1414,7 +1360,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 1108,
+   "participants": 1114,
    "id": "506d1d7470dc",
    "prize_usd": null,
    "category": "General ML & AI",
@@ -1474,7 +1420,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 708,
+   "participants": 1133,
    "id": "6347790e3f84",
    "prize_usd": 30000.0,
    "category": "Audio & Speech",
@@ -1533,7 +1479,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 51,
+   "participants": 56,
    "id": "c8d419281529",
    "prize_usd": 10.74,
    "category": "General ML & AI",
@@ -1562,7 +1508,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 661,
+   "participants": 698,
    "id": "17fc8d3d5a2c",
    "prize_usd": 51000.0,
    "category": "General ML & AI",
@@ -1614,9 +1560,9 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 568,
+   "participants": 603,
    "id": "55928190698d",
-   "prize_usd": 32462.89,
+   "prize_usd": 32474.46,
    "category": "LLMs & Agents",
    "is_research": false,
    "sources": [
@@ -1650,6 +1596,35 @@
    "is_new": false
   },
   {
+   "name": "AGENTRA 2K26",
+   "url": "https://agentra-2k26.devpost.com/",
+   "platform": "Devpost",
+   "start_date": "2026-12-04",
+   "end_date": "2027-02-12",
+   "prize_raw": "$0",
+   "tags": [
+    "machine learning/ai",
+    "open ended",
+    "productivity",
+    "online"
+   ],
+   "competition_type": "hackathon",
+   "organizer": "Innovation Hacks",
+   "co_authors": null,
+   "journal_venue": null,
+   "description": null,
+   "participants": 12,
+   "id": "02216113dd52",
+   "prize_usd": null,
+   "category": "General ML & AI",
+   "is_research": false,
+   "sources": [
+    "devpost"
+   ],
+   "first_seen": "2026-12-05",
+   "is_new": true
+  },
+  {
    "name": "AMD Global Physical AI Behavioral Safety Challenge",
    "url": "https://zindi.africa/competitions/amd-global-physical-ai-safety-challenge",
    "platform": "Zindi",
@@ -1664,7 +1639,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 726,
+   "participants": 764,
    "id": "dbab8e8aa3e2",
    "prize_usd": 10000.0,
    "category": "General ML & AI",
@@ -1690,7 +1665,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": null,
-   "participants": 451,
+   "participants": 467,
    "id": "03b497f00cab",
    "prize_usd": 10000.0,
    "category": "Other",
@@ -1762,7 +1737,7 @@
    "url": "https://tianchi.aliyun.com/competition/entrance/532538",
    "platform": "Tianchi",
    "start_date": "2026-11-30",
-   "end_date": "2027-03-02",
+   "end_date": "2027-03-11",
    "prize_raw": "¥100,000 CNY",
    "tags": [],
    "competition_type": "featured",
@@ -1770,9 +1745,9 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "奖金",
-   "participants": 30,
+   "participants": 43,
    "id": "dff3692c8b13",
-   "prize_usd": 14984.69,
+   "prize_usd": 14968.65,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -1786,7 +1761,7 @@
    "url": "https://tianchi.aliyun.com/competition/entrance/532537",
    "platform": "Tianchi",
    "start_date": "2026-11-30",
-   "end_date": "2027-03-02",
+   "end_date": "2027-03-11",
    "prize_raw": "¥100,000 CNY",
    "tags": [],
    "competition_type": "featured",
@@ -1794,9 +1769,9 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "奖金",
-   "participants": 66,
+   "participants": 89,
    "id": "1811bbe1bd7d",
-   "prize_usd": 14984.69,
+   "prize_usd": 14968.65,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -1804,6 +1779,36 @@
    ],
    "first_seen": "2026-11-30",
    "is_new": false
+  },
+  {
+   "name": "MYOCARDIA: Segment Myocarditis Lesions in Cardiac MRI",
+   "url": "https://www.aphp-data-challenges.org/en/myocardia/",
+   "platform": "Independent",
+   "start_date": "2027-01-11",
+   "end_date": "2027-03-31",
+   "prize_raw": "$27,000",
+   "tags": [
+    "medical",
+    "cardiology",
+    "vision",
+    "segmentation",
+    "supervised"
+   ],
+   "competition_type": "competition",
+   "organizer": "MIRACL.ai (AP-HP), Health Data Hub",
+   "co_authors": null,
+   "journal_venue": null,
+   "description": "Organised by MIRACL.ai, the cardiovascular imaging research platform of AP-HP (Greater Paris University Hospitals), with the French Health Data Hub. Prize pool of EUR 25,000 (12,000 / 8,000 / 5,000). Teams of 1 to 5.",
+   "participants": null,
+   "id": "39c0c07ae1d7",
+   "prize_usd": 27000.0,
+   "category": "Healthcare & Biology",
+   "is_research": false,
+   "sources": [
+    "mlcontests"
+   ],
+   "first_seen": "2026-12-05",
+   "is_new": true
   },
   {
    "name": "资金流入流出预测-挑战Baseline",
@@ -1818,7 +1823,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "天池认证",
-   "participants": 16595,
+   "participants": 16637,
    "id": "465b948a6fbb",
    "prize_usd": null,
    "category": "Other",
@@ -1842,9 +1847,9 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "天池打榜赛，欢迎打榜",
-   "participants": 3131,
+   "participants": 3134,
    "id": "7bb88795a7eb",
-   "prize_usd": 1648.32,
+   "prize_usd": 1646.55,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -1866,9 +1871,9 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "天池认证",
-   "participants": 737,
+   "participants": 740,
    "id": "103d7286b3ad",
-   "prize_usd": 749.23,
+   "prize_usd": 748.43,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -1941,7 +1946,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "第十二届中国健康信息处理大会（CHIP 2026）评测-赛后评测",
-   "participants": 657,
+   "participants": 664,
    "id": "844cce87824f",
    "prize_usd": null,
    "category": "Other",
@@ -2016,7 +2021,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "Looking for a great way to start working with LLMs? See if you can summarize research papers from an open archive of the social sciences.",
-   "participants": 679,
+   "participants": 680,
    "id": "1ef33bdeba15",
    "prize_usd": null,
    "category": "LLMs & Agents",
@@ -2090,7 +2095,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "Can you predict whether people got H1N1 and seasonal flu vaccines using information they shared about their backgrounds, opinions, and health behaviors?",
-   "participants": 9392,
+   "participants": 9394,
    "id": "8bc6904fcd2a",
    "prize_usd": null,
    "category": "Healthcare & Biology",
@@ -2142,7 +2147,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "Using environmental data collected by U.S. Federal Government agencies, can you predict the number of dengue fever cases reported each week in San Juan, Puerto Rico and Iquitos, Peru?",
-   "participants": 17908,
+   "participants": 17910,
    "id": "36d82d9adbfc",
    "prize_usd": null,
    "category": "Healthcare & Biology",
@@ -2168,7 +2173,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "Can you predict which water pumps are faulty to promote access to clean, potable water across Tanzania? This is an intermediate-level practice competition.",
-   "participants": 20270,
+   "participants": 20271,
    "id": "3a0393f557af",
    "prize_usd": null,
    "category": "Other",
@@ -2194,7 +2199,7 @@
    "co_authors": null,
    "journal_venue": null,
    "description": "Can you predict the level of damage to buildings caused by the 2015 Gorkha earthquake in Nepal based on aspects of building location and construction?",
-   "participants": 9204,
+   "participants": 9213,
    "id": "25b88018cf74",
    "prize_usd": null,
    "category": "Other",
@@ -2244,7 +2249,7 @@
    "description": "シミュレータを使った空戦AＩに挑戦しよう！",
    "participants": null,
    "id": "e1c9136970aa",
-   "prize_usd": 11944.72,
+   "prize_usd": 11945.49,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -2268,7 +2273,7 @@
    "description": "様々な地域の人流を予測しよう!",
    "participants": null,
    "id": "fd684bace341",
-   "prize_usd": 559.91,
+   "prize_usd": 559.94,
    "category": "Other",
    "is_research": false,
    "sources": [
@@ -3936,7 +3941,7 @@
    "is_new": false
   },
   {
-   "name": "Персональное ранжирование | Avito ML cup 2026 1,878 13,238 5 d. until end Dec 9, 2026, 9:00 AM 42 23 14 +56",
+   "name": "Персональное ранжирование | Avito ML cup 2026 1,901 13,624 4 d. until end Dec 9, 2026, 9:00 AM 44 24 15 +56",
    "url": "https://ods.ai/competitions/avitotechrecsys2026",
    "platform": "ODS.ai",
    "start_date": null,

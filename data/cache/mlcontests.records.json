@@ -1,5 +1,5 @@
 {
-"fetched_at": "2026-12-05T14:55:11.455711+00:00",
+"fetched_at": "2026-12-06T14:54:26.912389+00:00",
 "records": [
 {
 "name": "Predict Cross-sectional Equity Returns",
@@ -196,35 +196,6 @@
 ],
 "competition_type": null,
 "organizer": "Google Quantum AI",
-"co_authors": null,
-"journal_venue": null,
-"description": null,
-"participants": null,
-"id": null,
-"canonical_url": null,
-"prize_usd": null,
-"category": null,
-"is_research": false,
-"sources": [],
-"first_seen": null,
-"is_new": false
-},
-{
-"name": "Domain-Specific Question Answering with LLMs",
-"url": "https://www.codabench.org/competitions/17954/",
-"platform": "Codabench",
-"source": "mlcontests",
-"start_date": "2026-09-28",
-"end_date": "2026-12-05",
-"prize_raw": "$20,000",
-"tags": [
-"llm",
-"rag",
-"nlp",
-"subjective"
-],
-"competition_type": null,
-"organizer": "IEEE CIS",
 "co_authors": null,
 "journal_venue": null,
 "description": null,

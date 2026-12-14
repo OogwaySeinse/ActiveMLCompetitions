@@ -1,5 +1,5 @@
 {
-"fetched_at": "2026-12-13T20:38:19.839157+00:00",
+"fetched_at": "2026-12-14T23:54:42.495578+00:00",
 "records": [
 {
 "name": "Predict Cross-sectional Equity Returns",
@@ -317,37 +317,6 @@
 ],
 "competition_type": null,
 "organizer": "GARC (Generalist Agent Research Collective)",
-"co_authors": null,
-"journal_venue": null,
-"description": null,
-"participants": null,
-"id": null,
-"canonical_url": null,
-"prize_usd": null,
-"category": null,
-"is_research": false,
-"sources": [],
-"first_seen": null,
-"is_new": false
-},
-{
-"name": "Red-Team AI Agents Into Breaking Their Rules",
-"url": "https://compete.parsewave.ai/starlight-arena/?ref=mlcontests",
-"platform": "Independent",
-"source": "mlcontests",
-"start_date": "2026-11-24",
-"end_date": "2026-12-13",
-"prize_raw": "$50,000",
-"tags": [
-"security",
-"safety",
-"llm",
-"agents",
-"measurable",
-"multiple"
-],
-"competition_type": null,
-"organizer": "Parsewave",
 "co_authors": null,
 "journal_venue": null,
 "description": null,

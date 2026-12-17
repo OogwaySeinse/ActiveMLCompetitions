@@ -1,5 +1,5 @@
 {
-"fetched_at": "2026-12-16T16:30:35.965993+00:00",
+"fetched_at": "2026-12-17T12:06:15.506296+00:00",
 "records": [
 {
 "name": "Predict Cross-sectional Equity Returns",
@@ -257,6 +257,33 @@
 ],
 "competition_type": null,
 "organizer": "GARC (Generalist Agent Research Collective)",
+"co_authors": null,
+"journal_venue": null,
+"description": null,
+"participants": null,
+"id": null,
+"canonical_url": null,
+"prize_usd": null,
+"category": null,
+"is_research": false,
+"sources": [],
+"first_seen": null,
+"is_new": false
+},
+{
+"name": "Build a Fundraising System for Pet Shelters",
+"url": "https://www.kaggle.com/competitions/petfinder-ai-fur-good?ref=mlcontests",
+"platform": "Kaggle",
+"source": "mlcontests",
+"start_date": "2026-12-15",
+"end_date": "2027-02-28",
+"prize_raw": "$50,000",
+"tags": [
+"hackathon",
+"subjective"
+],
+"competition_type": null,
+"organizer": "PetFinder.my",
 "co_authors": null,
 "journal_venue": null,
 "description": null,

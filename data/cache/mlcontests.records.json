@@ -1,5 +1,5 @@
 {
-"fetched_at": "2026-12-18T11:46:44.514447+00:00",
+"fetched_at": "2026-12-19T11:15:07.961395+00:00",
 "records": [
 {
 "name": "Predict Cross-sectional Equity Returns",
@@ -318,6 +318,35 @@
 "co_authors": null,
 "journal_venue": null,
 "description": "Organised by MIRACL.ai, the cardiovascular imaging research platform of AP-HP (Greater Paris University Hospitals), with the French Health Data Hub. Prize pool of EUR 25,000 (12,000 / 8,000 / 5,000). Teams of 1 to 5.",
+"participants": null,
+"id": null,
+"canonical_url": null,
+"prize_usd": null,
+"category": null,
+"is_research": false,
+"sources": [],
+"first_seen": null,
+"is_new": false
+},
+{
+"name": "Predict Cancer Risk from Clinical and Biomarker Factors",
+"url": "https://www.kaggle.com/competitions/novartis-breastcancer?ref=mlcontests",
+"platform": "Kaggle",
+"source": "mlcontests",
+"start_date": "2026-12-17",
+"end_date": "2027-03-18",
+"prize_raw": "$50,000",
+"tags": [
+"healthcare",
+"medicine",
+"tabular",
+"measurable"
+],
+"competition_type": null,
+"organizer": "Novartis ",
+"co_authors": null,
+"journal_venue": null,
+"description": null,
 "participants": null,
 "id": null,
 "canonical_url": null,

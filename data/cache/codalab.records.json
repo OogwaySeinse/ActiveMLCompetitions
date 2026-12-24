@@ -1,5 +1,5 @@
 {
-"fetched_at": "2026-12-23T12:53:35.721065+00:00",
+"fetched_at": "2026-12-24T12:57:27.637212+00:00",
 "records": [
 {
 "name": "MPDD'25 Model Evaluation@ACM Multimedia2025 - Track 2 Young Adult",
@@ -1287,7 +1287,7 @@
 "co_authors": null,
 "journal_venue": null,
 "description": "Submission site for the 2020 DAVIS Challenge on Video Object Segmentation for the semi-supervised track.",
-"participants": 275,
+"participants": 276,
 "id": null,
 "canonical_url": null,
 "prize_usd": null,

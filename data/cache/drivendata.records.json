@@ -1,5 +1,5 @@
 {
-"fetched_at": "2026-12-24T12:57:19.090358+00:00",
+"fetched_at": "2026-12-25T12:50:33.454912+00:00",
 "records": [
 {
 "name": "Where the Wild Features Are",
@@ -63,7 +63,7 @@
 "co_authors": null,
 "journal_venue": null,
 "description": "Use existing data from NASA's Open Science Data Repository (OSDR) to produce new, publishable findings in astronaut precision health and space crop viability.",
-"participants": 365,
+"participants": 379,
 "id": null,
 "canonical_url": null,
 "prize_usd": null,
@@ -90,7 +90,7 @@
 "co_authors": null,
 "journal_venue": null,
 "description": "A multi-round prediction league to forecast the results of forthcoming social science randomized controlled trials (RCTs).",
-"participants": 176,
+"participants": 263,
 "id": null,
 "canonical_url": null,
 "prize_usd": null,
@@ -169,7 +169,7 @@
 "co_authors": null,
 "journal_venue": null,
 "description": "Can you predict whether people got H1N1 and seasonal flu vaccines using information they shared about their backgrounds, opinions, and health behaviors?",
-"participants": 9433,
+"participants": 9434,
 "id": null,
 "canonical_url": null,
 "prize_usd": null,
@@ -273,7 +273,7 @@
 "co_authors": null,
 "journal_venue": null,
 "description": "Can you predict which water pumps are faulty to promote access to clean, potable water across Tanzania? This is an intermediate-level practice competition.",
-"participants": 20366,
+"participants": 20367,
 "id": null,
 "canonical_url": null,
 "prize_usd": null,

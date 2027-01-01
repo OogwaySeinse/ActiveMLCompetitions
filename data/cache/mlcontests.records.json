@@ -1,38 +1,6 @@
 {
-"fetched_at": "2026-12-31T13:40:55.177477+00:00",
+"fetched_at": "2027-01-01T14:11:35.522087+00:00",
 "records": [
-{
-"name": "Predict Cross-sectional Equity Returns",
-"url": "https://hub.crunchdao.com/competitions/datacrunch-2?ref=mlcontests",
-"platform": "CrunchDAO",
-"source": "mlcontests",
-"start_date": "2026-01-05",
-"end_date": "2026-12-31",
-"prize_raw": "$52,000",
-"tags": [
-"supervised",
-"tabular",
-"timeseries",
-"forecasting",
-"measurable",
-"regression",
-"finance"
-],
-"competition_type": null,
-"organizer": "Crunch Capital",
-"co_authors": null,
-"journal_venue": null,
-"description": null,
-"participants": null,
-"id": null,
-"canonical_url": null,
-"prize_usd": null,
-"category": null,
-"is_research": false,
-"sources": [],
-"first_seen": null,
-"is_new": false
-},
 {
 "name": "NFL Big Data Bowl 2027",
 "url": "https://www.kaggle.com/competitions/nfl-big-data-bowl-2027?ref=mlcontests",
